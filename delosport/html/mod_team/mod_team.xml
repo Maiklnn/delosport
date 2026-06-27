@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.9" client="site" method="upgrade">
+    <name>Custom Module</name>
+    <author>Your Name</author>
+    <version>1.0.0</version>
+    <description>A custom module for Joomla.</description>
+    <files>
+        <filename module="mod_custommodule">mod_team.php</filename>
+        <filename>index.html</filename>
+        <folder>tmpl</folder>
+    </files>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="picture" type="media" label="Picture" description="Select an image."/>
+                <field name="fio" type="text" default="" label="FIO" description="Enter FIO."/>
+                <field name="position" type="text" default="" label="Position" description="Enter position."/>
+                <field name="options" type="sql" multiple="true" label="Options" query="SELECT some_column AS value, some_column AS text FROM #__your_table" key_field="value" value_field="text" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

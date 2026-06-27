@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE install PUBLIC "-//Joomla! 2.5//DTD template 1.0//EN" "https://www.joomla.org/xml/dtd/2.5/template-install.dtd">
+<extension version="3.1" type="template" client="site">
+	<name>delosport</name>
+	<version>1.0</version>
+	<creationDate>9/22/2022</creationDate>
+	<author>IT Agent</author>
+	<authorEmail>ivan.br@list.ru</authorEmail>
+	<copyright>Copyright (C) 2022. All rights reserved.</copyright>
+	<description>Delosport Template</description>
+	<files>
+		<filename>favicon.ico</filename>
+		<filename>index.php</filename>
+		<filename>templateDetails.xml</filename>
+		<filename>template_preview.png</filename>
+		<filename>template_thumbnail.png</filename>
+		<folder>css</folder>
+		<folder>img</folder>
+		<folder>js</folder>
+
+	</files>
+	<positions>
+		<position>breadcrumbs</position>
+		<position>menu</position>
+		<position>before_content</position>
+		<position>after_content</position>
+		<position>footer</position>
+		<position>preim</position>
+	</positions>
+	<config>
+		<fields name="params">
+			<fieldset name="advanced">
+			    <field 
+					name="phone"  
+					type="text" 
+					label="Phone"
+					description=""
+					default=""
+				/>
+				<field 
+					name="email"  
+					type="text" 
+					label="Email"
+					description=""
+					default=""
+				/>
+ 				<field 
+					name="mobifitnes"  
+					type="url" 
+					label="MobiFitnes Link"
+					description="Link to Mobifitness account authorization"
+					default=""
+				/>    
+ 				<field 
+					name="vk"  
+					type="url" 
+					label="VK Link"
+					description="Link VK page"
+					default=""
+				/>	
+ 				<field 
+					name="telegram"  
+					type="url" 
+					label="Telegram Link"
+					description="Link Telegram page"
+					default=""
+				/>		
+				<field 
+					name="dzen"  
+					type="url" 
+					label="Dzen Link"
+					description="Link dzen page"
+					default=""
+				/>		
+				<field 
+					name="wa"  
+					type="url" 
+					label="What's App Link"
+					description="Link What's App page"
+					default=""
+				/>	
+              
+              
+				<field 
+					name="max"  
+					type="url" 
+					label="Max Link"
+					description="Link max page"
+					default=""
+				/>	              
+              
+          
+				<field 
+					name="pm"  
+					type="url" 
+					label="Google Play Link"
+					description="Link Google Play page"
+					default=""
+				/>		
+				<field 
+					name="as"  
+					type="url" 
+					label="App Store Link"
+					description="Link App Store page"
+					default=""
+				/>		
+ 				<field 
+					name="metric"  
+					type="textarea" 
+					label="Metrics"
+					description="Insert code here"
+					filter="raw"
+					default=""
+				/>									
+			</fieldset>
+		</fields>
+	</config>
+</extension>
